@@ -1,0 +1,41 @@
+html {
+  /* px significa "píxeles". El tamaño de fuente base ahora mide 10 píxeles de alto */
+  font-size: 10px;
+  /* Reemplaza PLACEHOLDER por el valor de la propiedad font-family que obtuviste de Google Fonts */
+  font-family: "Dokdo", system-ui;
+  background-color: #5cd6d6;
+}
+
+h1 {
+  font-size: 60px;
+  text-align: center;
+}
+
+p,
+li {
+  font-size: 20px;
+  line-height: 1;
+  letter-spacing: 1px;
+  color: white;
+}
+
+body {
+  width: 600px;
+  margin: 0 auto;
+  background-color: #9daeae;
+  padding: 0 20px 20px 20px;
+  border: 5px solid white;
+}
+
+h1 {
+  margin: 0;
+  padding: 20px 0;
+  color: #bf2673;
+  text-shadow: 3px 3px 1px white;
+}
+
+img {
+  display: block;
+  margin: 0 auto;
+  max-width: 50%;
+}
